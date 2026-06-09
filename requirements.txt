@@ -1,0 +1,8 @@
+opencv-python
+Pillow
+gradio
+fastapi
+uvicorn
+python-multipart
+requests
+numpy

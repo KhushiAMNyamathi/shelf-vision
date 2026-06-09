@@ -1,0 +1,11 @@
+venv/
+venvScriptsactivate/
+__pycache__/
+*.pyc
+*.jpg
+*.png
+*.jpeg
+.env
+*.egg-info/
+dist/
+.gradio/
